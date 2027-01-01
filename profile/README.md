@@ -11,6 +11,11 @@
 [![Guides](https://img.shields.io/badge/Guides-0073C7?style=for-the-badge&logo=gitbook&logoColor=white)](https://knowledge.wslatl.com)
 [![Status](https://img.shields.io/badge/Status-0073C7?style=for-the-badge&logo=statuspage&logoColor=white)](https://wslatl.com/status)
 
+[![TikTok](https://img.shields.io/badge/-5000F8?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@wslatl.llc)
+[![YouTube](https://img.shields.io/badge/-5000F8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@wslatl)
+[![Instagram](https://img.shields.io/badge/-5000F8?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/wslatl.llc/)
+[![X](https://img.shields.io/badge/-5000F8?style=for-the-badge&logo=x&logoColor=white)](https://x.com/wslatl)
+
 </div>
 
 ---
