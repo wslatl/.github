@@ -1,89 +1,64 @@
-<div align="center">
+<p align="center">
+  <a href="https://wslatl.com"><img src="https://raw.githubusercontent.com/wslatl/wslatl.com/main/platform/brand/share/share-card.png" alt="WSLATL Private Hosting. Hosting that actually gives a damn." width="100%"></a>
+</p>
 
-<a href="https://wslatl.com"><img src="https://raw.githubusercontent.com/wslatl/wslatl.com/main/platform/brand/share/share-card.png" alt="WSLATL Private Hosting. Hosting that actually gives a damn." width="100%"></a>
+<p align="center">
+  <a href="https://wslatl.com/register"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/get-started.png" alt="Get started" height="46"></a>
+  <a href="https://wslatl.com/pricing"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/pricing.png" alt="See plans and pricing" height="46"></a>
+  <a href="https://wslatl.com/discord"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/discord.png" alt="Ask us on Discord" height="46"></a>
+</p>
 
-![Access: application only](https://img.shields.io/badge/Access-Application_Only-5000F8?style=for-the-badge)
-![Support: real people](https://img.shields.io/badge/Support-Real_People-0073C7?style=for-the-badge)
-![Based in Missouri, USA](https://img.shields.io/badge/Based_In-Missouri,_USA-0088EC?style=for-the-badge)
+<p align="center">
+  <a href="https://www.tiktok.com/@wslatl.llc"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/tiktok.png" alt="TikTok" height="40"></a>
+  <a href="https://www.youtube.com/@wslatl"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/youtube.png" alt="YouTube" height="40"></a>
+  <a href="https://www.instagram.com/wslatl.llc/"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/instagram.png" alt="Instagram" height="40"></a>
+  <a href="https://x.com/wslatl"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/x.png" alt="X" height="40"></a>
+</p>
 
-[![Website](https://img.shields.io/badge/Website-0073C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wslatl.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://wslatl.com/discord)
-[![Guides](https://img.shields.io/badge/Guides-0073C7?style=for-the-badge&logo=gitbook&logoColor=white)](https://knowledge.wslatl.com)
-[![Status](https://img.shields.io/badge/Status-0073C7?style=for-the-badge&logo=statuspage&logoColor=white)](https://wslatl.com/status)
-
-[![TikTok](https://img.shields.io/badge/-5000F8?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@wslatl.llc)
-[![YouTube](https://img.shields.io/badge/-5000F8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@wslatl)
-[![Instagram](https://img.shields.io/badge/-5000F8?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/wslatl.llc/)
-[![X](https://img.shields.io/badge/-5000F8?style=for-the-badge&logo=x&logoColor=white)](https://x.com/wslatl)
-
-</div>
-
----
-
-## Who we are
-
-WSLATL is a small, **privately run hosting company in Missouri**.
-
-We used to work inside other hosting companies and got tired of watching them ignore their clients. Tickets piled up, and people got passed around by staff who didn't know their setup. So we started our own and kept it small enough to do better.
-
-### What that means for you
-
-- A person reads **every application**
-- **DDoS protection** on every game server
-- Most servers go live the **same day** you're approved
-- **30 days' written notice** before any price increase
-
-> We're not trying to be the biggest hosting company. We're trying to be the one you'd actually recommend to a friend.
-
----
+We used to work inside other hosting companies, and we got tired of watching them ignore their clients. So we started our own in Missouri and kept it small. A person reads every application, and a person answers when something breaks.
 
 ## What we host
 
-| Service | What you get |
-| --- | --- |
-| **Game servers** | Pterodactyl panel, DDoS protection and mod support. You pay by RAM, not by which game you run. |
-| **VPS** | Full root access and your pick of OS, on SATA SSD or NVMe. |
-| **Dedicated servers** | Your own hardware with NVMe storage and IPMI/KVM access. Tell us what you need and we'll quote it. |
-| **Web hosting** | cPanel with free SSL, email, one-click app installs and monthly backups. |
+<p align="center">
+  <a href="https://wslatl.com/pricing#vps"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/vps.png" alt="VPS hosting from $5.91 a month. Full root access and your choice of OS, 2 to 16 GB RAM, 1 to 8 vCPU, NVMe or SATA SSD." width="344"></a>
+  <a href="https://wslatl.com/pricing#game-servers"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/game-servers.png" alt="Game server hosting from $8.18 a month. Pterodactyl panel, mods and plugins, DDoS protection included, priced by RAM and not by game." width="344"></a>
+  <a href="https://wslatl.com/pricing#web-hosting"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/web-hosting.png" alt="Web hosting from $1.95 a month. cPanel with one-click app installs, free SSL certificates, email and monthly backups." width="344"></a>
+  <a href="https://wslatl.com/discord"><img src="https://raw.githubusercontent.com/wslatl/.github/main/profile/images/dedicated.png" alt="Dedicated servers, quoted for your build. Hardware nobody else shares, NVMe storage, IPMI and KVM remote access." width="344"></a>
+</p>
 
-[![See plans and pricing](https://img.shields.io/badge/See_Plans_and_Pricing-0073C7?style=for-the-badge)](https://wslatl.com/pricing)
+If a price ever goes up, you get 30 days' written notice first.
 
----
+## What your server runs on
 
-## Getting a server
+| | Premium | Budget |
+| :-- | :-- | :-- |
+| **Processor** | AMD Ryzen 9 3900X | Intel Core i7-6700K |
+| **Storage** | NVMe, RAID 1 | SATA SSD, RAID 1 |
+| **Location** | Los Angeles | New York City |
 
-1. **Apply.** One of us reads every application, and most get approved the same day.
-2. **Pick a plan** in the billing portal. For a dedicated server, message us on [Discord](https://wslatl.com/discord) and we'll set it up with you.
-3. **Go live.** Game servers and VPS are usually running the same day. Dedicated servers usually take a few business days.
+Budget is an older, busier processor, which is why it costs less. This covers our VPS and game servers.
 
-[![Request access](https://img.shields.io/badge/Request_Access-5000F8?style=for-the-badge)](https://wslatl.com/register)
+## How to get a server
 
----
+1. **[Send a short application.](https://wslatl.com/register)** Most are approved the same day.
+2. **Pick a plan** in the billing portal. For a dedicated server, tell us on [Discord](https://wslatl.com/discord) what you need.
+3. **Your server goes live.** Game servers and VPS usually the same day, dedicated servers in a few business days.
 
-## Our code
+## Need a hand?
 
-| Project | What it is |
-| --- | --- |
-| [**VulnRadar**](https://github.com/VulnRadar/vulnradar.dev) | Our web vulnerability scanner. It's open source under GPL-3.0, and you can use it at [vulnradar.dev](https://vulnradar.dev) or host it yourself. |
-| [**wslatl.com**](https://github.com/wslatl/wslatl.com) | The source for our website. Feel free to read through it, but it's not open source. |
+| What you need | Where to go |
+| :-- | :-- |
+| **Ask a question** | [Discord](https://wslatl.com/discord) is the fastest way to reach us |
+| **Already a client** | Open a ticket in the [billing portal](https://wslatl.com/billing) |
+| **Something is down** | Check the [status page](https://wslatl.com/status) |
+| **Set something up** | Follow one of our [guides](https://knowledge.wslatl.com) |
+| **Report abuse** | The [abuse policy](https://wslatl.com/legal/abuse) says what to send |
+| **Found a security hole** | Email support@wslatl.com with "Security" in the subject, before you tell anyone else |
 
----
+## Also from us
 
-## Getting help
+**[VulnRadar](https://github.com/VulnRadar)** is our open-source website security scanner. Use it at [vulnradar.dev](https://vulnradar.dev) or run your own copy.
 
-- **Questions:** ask on [Discord](https://wslatl.com/discord). It's the fastest way to reach us.
-- **Already a client:** open a ticket in the [billing portal](https://wslatl.com/billing).
-- **Something down:** check the [status page](https://wslatl.com/status).
-- **Setup help:** start with our [guides](https://knowledge.wslatl.com).
-- **Abuse reports:** the [abuse policy](https://wslatl.com/legal/abuse) says what to send.
+You can also read the [source of our website](https://github.com/wslatl/wslatl.com), though that one isn't open source.
 
-> **Found a security hole?** Please tell us before you tell anyone else. Email support at wslatl.com with "Security" in the subject.
-
----
-
-<div align="center">
-
-**The WSLATL Team**<br>
-<sub>WSLATL LLC, Missouri, USA</sub>
-
-</div>
+<p align="center"><sub>WSLATL LLC, Missouri, USA</sub></p>
